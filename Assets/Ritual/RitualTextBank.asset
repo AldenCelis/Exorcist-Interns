@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19bc1dbea07e244d7a1b57495d883ded, type: 3}
+  m_Name: RitualTextBank
+  m_EditorClassIdentifier: Assembly-CSharp::RitualTextBank
+  entries:
+  - type: 0
+    templates:
+    - Set a candle on the {circle} circle.
+    - A candle must burn upon the {circle} mark. Not the others.
+    - Find the {circle} circle and stand a candle in it.
+    illustration: {fileID: 0}
+  - type: 1
+    templates:
+    - Pour salt around the middle of the house. About {n} pinches.
+    - Ring the centre with salt. {n} pinches at least. Don't be stingy.
+    - 'Salt, salt, salt: at least {n} pinches, close to the centre.'
+    illustration: {fileID: 0}
+  - type: 2
+    templates:
+    - Set incense down near the centre and light it.
+    - Light a stick of incense close to the salt, in the middle of the house.
+    - Incense. Centre of the house. Lit. Don't breathe it in.
+    illustration: {fileID: 0}
+  - type: 3
+    templates:
+    - Ring the bell {times}.
+    - The bell must sound {times}, no more, no less.
+    - Ring it {times}. Loudly.
+    illustration: {fileID: 0}
+  - type: 4
+    templates:
+    - Splash the demon with holy water {times}.
+    - Holy water on the demon, {times}. Aim for the face.
+    - Hit the demon with holy water {times}. It stings.
+    illustration: {fileID: 0}
+  marginNotes:
+  - Dave swears the order doesn't matter. It does.
+  - Smudged and unreadable, except for the word "oops".
+  - Whoever holds the next page is probably lying.
+  - The previous intern was eaten here. Take notes.
+  - Do NOT trust the bell page.
+  - Coffee stain. Probably important.
+  - If this is not step 1, why are you reading me first?
+  - Latin for "good luck".
+  - Pages are numbered. Shout your number.
+  - Hold this up to the light. Nothing happens, but it's fun.
+  circleNames:
+  - red
+  - blue
+  - green
+  paperColors:
+  - {r: 0.93, g: 0.87, b: 0.72, a: 1}
+  - {r: 0.88, g: 0.92, b: 0.78, a: 1}
+  - {r: 0.92, g: 0.8, b: 0.78, a: 1}
+  - {r: 0.8, g: 0.86, b: 0.93, a: 1}
+  - {r: 0.86, g: 0.8, b: 0.92, a: 1}
+  - {r: 0.95, g: 0.9, b: 0.62, a: 1}
