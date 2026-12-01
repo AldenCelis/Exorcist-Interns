@@ -59,15 +59,6 @@ Restart the extra Multiplayer Play Mode player after changing scenes or scripts.
 - Relay requires the project to be linked to a Unity Cloud project; otherwise the game falls back to LAN.
 - Multiplayer Play Mode clones must be restarted after scene changes.
 - The thrown item's flight is simulated on the host, so clients with high latency see it with a small delay.
-- Menu logo artwork spells "EXORIST" (needs a new PNG).
 - Some NavMesh agent warnings may appear in the console when the Glutton spawns.
 - Only tested with 2 players so far.
 
-## Screenshots / GIFs of a two-player session
-
-_Add before submitting:_
-- [ ] Host in the lobby showing the join code
-- [ ] Two characters in the lobby screen
-- [ ] Both players in the house (one's view of the other)
-- [ ] Player picking up / throwing an item, seen from the other player
-- [ ] GIF: second player joining with the code
